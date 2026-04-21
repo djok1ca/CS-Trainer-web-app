@@ -1,0 +1,39 @@
+# =========================================
+# Python
+# =========================================
+**/__pycache__/
+django_project/app/__pycache__/
+*.py[cod]
+*.egg-info/
+*.so
+
+# =========================================
+# Virtual environments
+# =========================================
+venv/
+.env/
+.venv/
+ENV/
+
+# =========================================
+# Django
+# =========================================
+db.sqlite3
+media/
+staticfiles/
+*.log
+# Ignore all migrations (you can add specific ones manually if needed)
+**/migrations/
+django_project/.idea/
+
+# =========================================
+# IDE / PyCharm
+# =========================================
+.idea/
+*.iml
+
+# =========================================
+# OS / Misc
+# =========================================
+.DS_Store
+Thumbs.db
